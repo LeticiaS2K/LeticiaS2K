@@ -30,7 +30,7 @@
 <img src="./issues/skills.svg" width="100%" />
 
 
-
+<br/><br/>
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,mysql,postgres&theme=dark" />
@@ -47,30 +47,10 @@
 
 Excel · Google Sheets · Power BI · pgAdmin · ChatGPT · Claude · OpenAI API · Streamlit
 
+<sub>Currently exploring: Power Query · DAX · Pandas · Jupyter Notebook · Gemini · n8n</sub>
 <br/><br/>
 
-<sub>Currently exploring: Power Query · DAX · Pandas · Jupyter Notebook · Gemini · n8n</sub>
-
 </div>
-
-
-
-
-
-## ✦ GitHub Statistics
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=LeticiaS2K&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B794F4&icon_color=B794F4&text_color=C9D1D9" />
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeticiaS2K&layout=compact&hide_border=true&bg_color=0D1117&title_color=B794F4&text_color=C9D1D9" />
-
-
-
-<img src="https://streak-stats.demolab.com?user=LeticiaS2K&theme=transparent&hide_border=true&ring=B794F4&fire=B794F4&currStreakLabel=B794F4" width="70%" />
-
-</div>
-
 
 
 ## ✦ Contribution Activity
