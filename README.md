@@ -1,88 +1,150 @@
-<!-- Header -->
+ <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Letícia+Rodrigues&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Computer+Science+·+Full+Stack+Developer+·+Brasília,+DF&descAlignY=62&descColor=e0d4cc&animation=fadeIn&fontAlign=50" />
-</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160D2B,50:54258A,100:A855F7&height=190&section=header&text=Let%C3%ADcia%20Rodrigues&fontSize=42&fontColor=F5E9FF&fontAlignY=38&desc=Data%20Analysis%20%7C%20AI%20Engineering&descSize=17&descAlignY=60&animation=fadeIn" width="100%"/>
+
+<!-- Pixel Art Avatar -->
+<img src="./assets/profile-pixel-art.png" width="340" alt="Letícia pixel art avatar"/>
 
 <br/>
 
-<div align="center">
-  <a href="mailto:leticiarodriguespereirasantos@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/letícia-rodrigues-67823a2a4">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=LeticiaS2K&style=flat-square&color=8e9baa&label=profile+views"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=550&lines=Hello%2C+world!+%E2%9C%A8;Computer+Science+student;Exploring+Data+%26+Artificial+Intelligence;Turning+data+into+insights+%F0%9F%92%9C" />
+
+<br/><br/>
+
+<a href="mailto:leticiarodriguespereirasantos@gmail.com">
+<img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/letícia-rodrigues-67823a2a4">
+<img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=LeticiaS2K&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS"/>
+
 </div>
+
+---
+
+## ✦ About Me
+
+```python
+class Leticia:
+    def __init__(self):
+        self.name = "Letícia Rodrigues"
+        self.degree = "Computer Science"
+        self.focus = ["Data Analysis", "AI Engineering"]
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Data Science",
+            "Technology"
+        ]
+
+    def goal(self):
+        return "Transforming ideas and data into intelligent solutions."
+```
+
+I'm a Computer Science student passionate about **Data Analysis and Artificial Intelligence**.
+
+I enjoy exploring how data can reveal insights and how AI can be used to create meaningful solutions.
+
+- 🎓 Computer Science student
+- 📊 Interested in Data Analysis and Data Science
+- 🤖 Exploring AI Engineering and Machine Learning
+- 🐍 Working with Python and SQL
+- 🌱 Always learning and experimenting with new technologies
+- 📍 Brasília, Brazil
+
+---
+
+## ✦ Tech Universe
+
+<div align="center">
+
+### Languages & Data
+
+<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" />
+
+<img src="https://img.shields.io/badge/SQL-8B5CF6?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data%20Analysis-6D28D9?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+
+### AI & Machine Learning
+
+<img src="https://img.shields.io/badge/Machine%20Learning-9333EA?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-A855F7?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20Engineering-7E22CE?style=for-the-badge&logo=probot&logoColor=white"/>
+
+### Tools & Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
+
+</div>
+
+---
+
+## ✦ Currently Exploring
+
+<div align="center">
+
+| 🌌 Area | 🔮 Focus |
+|:---:|:---|
+| Data Analysis | Data exploration and insights |
+| Machine Learning | ML fundamentals and predictive models |
+| AI Engineering | Building practical AI-powered applications |
+| Python | Programming and data manipulation |
+| SQL | Data querying and database fundamentals |
+
+</div>
+
+---
+
+## ✦ GitHub Universe
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=LeticiaS2K&show_icons=true&hide_border=true&bg_color=0D0B16&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&ring_color=A855F7&include_all_commits=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeticiaS2K&layout=compact&hide_border=true&bg_color=0D0B16&title_color=C084FC&text_color=E9D5FF"/>
 
 <br/>
 
----
-
-### 🎓  About Me
-
-I'm a Computer Science student with a strong interest in full stack development and artificial intelligence. I believe that combining technical rigor with creative thinking leads to better software — and I bring that mindset to everything I build.
-
-- &nbsp;Currently pursuing a degree in **Computer Science**
--  &nbsp;Building projects with **JavaScript, TypeScript, React and Node.js**
--  &nbsp;Exploring the fundamentals of **Artificial Intelligence & Machine Learning**
--  &nbsp;Continuously learning and evolving through hands-on projects
-- 📍 &nbsp;Based in **Brasília, DF, Brazil**
-
----
-
-### 🛠 Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frameworks & Tools**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+<img src="https://github-readme-streak-stats.herokuapp.com?user=LeticiaS2K&theme=transparent&hide_border=true&background=0D0B16&stroke=7C3AED&ring=C084FC&fire=E879F9&currStreakLabel=C084FC&sideLabels=C084FC&dates=9CA3AF"/>
 
 </div>
 
 ---
 
-### 📊 GitHub Stats
-
-
+## ✦ Contribution Galaxy
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=LeticiaS2K&theme=tokyonight&hide_border=true&background=0D1117&stroke=8E9BAA&ring=C9A89A&fire=C9A89A&currStreakLabel=C9A89A&sideLabels=A0AAB4&dates=A0AAB4" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=LeticiaS2K&bg_color=0D0B16&color=C084FC&line=A855F7&point=F5D0FE&area=true&hide_border=true" width="100%"/>
+
 </div>
 
 ---
 
-### 🚀 Currently Working On
+## ✦ Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-|  Full Stack App | End-to-end web application | React, Node.js, PostgreSQL |
-|  AI Study | Foundations of machine learning | Python, scikit-learn |
+<div align="center">
 
----
-
-### 📬 Get in Touch
-
-- 📧 &nbsp;[leticiarodriguespereirasantos@gmail.com](mailto:leticiarodriguespereirasantos@gmail.com)
-- 💼 &nbsp;[linkedin.com/in/letícia-rodrigues-67823a2a4](https://linkedin.com/in/letícia-rodrigues-67823a2a4)
+<a href="https://github.com/LeticiaS2K?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <br/>
 
+*Every project is another little universe of ideas, experiments and learning.*
+
+</div>
+
+---
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" />
+
+### ✧ Thanks for visiting my little universe! ✧
+
+**Keep learning. Keep building. Keep exploring.** 💜
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160D2B,50:54258A,100:A855F7&height=110&section=footer" width="100%"/>
+
 </div>
