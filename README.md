@@ -1,12 +1,12 @@
- <div align="center">
+<div align="center">
 
 <img src="./issues/header.svg" width="100%" />
 
 <br/>
 
-<img src="./imagens/profile.png" width="150" alt="Pixel art avatar" />
+<img src="./imagens/profile.png" width="100%" alt="Purple pixel art banner" />
 
-<br/>
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=B794F4&center=true&vCenter=true&width=600&lines=Data+Analysis;Artificial+Intelligence;Always+learning+and+creating" alt="Typing SVG" />
 
@@ -18,17 +18,18 @@
 
 </div>
 
+✦ About
 ---
 
 <img src="./issues/about.svg" width="100%" />
 
 
-
+## ✦ Tech Stack
 
 
 <img src="./issues/skills.svg" width="100%" />
 
-## ✦ Tech Stack
+
 
 <div align="center">
 
@@ -52,9 +53,9 @@ Excel · Google Sheets · Power BI · pgAdmin · ChatGPT · Claude · OpenAI API
 
 </div>
 
----
 
-<img src="./issues/gh-stats.svg" width="100%" />
+
+
 
 ## ✦ GitHub Statistics
 
@@ -64,13 +65,13 @@ Excel · Google Sheets · Power BI · pgAdmin · ChatGPT · Claude · OpenAI API
 
 <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeticiaS2K&layout=compact&hide_border=true&bg_color=0D1117&title_color=B794F4&text_color=C9D1D9" />
 
-<br/>
+
 
 <img src="https://streak-stats.demolab.com?user=LeticiaS2K&theme=transparent&hide_border=true&ring=B794F4&fire=B794F4&currStreakLabel=B794F4" width="70%" />
 
 </div>
 
----
+
 
 ## ✦ Contribution Activity
 
@@ -86,15 +87,11 @@ Excel · Google Sheets · Power BI · pgAdmin · ChatGPT · Claude · OpenAI API
 
 ---
 
-
-
 <div align="center">
 
 <img src="./imagens/cat.gif" width="120" alt="Animated pixel art cat" />
 
 <br/>
-
-
 
 **Learning, creating and discovering new paths.** ✦
 
