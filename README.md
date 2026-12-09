@@ -57,7 +57,7 @@ Excel · Google Sheets · Power BI · pgAdmin · ChatGPT · Claude · OpenAI API
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LeticiaS2K&bg_color=0D1117&color=B794F4&line=9B72CF&point=D8B4FE&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LeticiaS2K&bg_color=0D1117&color=B794F4&line=9B72CF&point=D8B4FE&area=true&hide_border=true" width="100%" />
 
 <br/>
 
