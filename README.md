@@ -145,6 +145,6 @@ I enjoy exploring how data can reveal insights and how AI can be used to create 
 
 **Keep learning. Keep building. Keep exploring.** 💜
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160D2B,50:54258A,100:A855F7&height=110&section=footer" width="100%"/>
+<img src="https://raw.githubusercontent.com/LeticiaS2K/LeticiaS2K/output/contribution-fx.svg" width="100%"/>
 
 </div>
