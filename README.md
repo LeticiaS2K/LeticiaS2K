@@ -1,11 +1,10 @@
- 
-<div align="center">
+ <div align="center">
 
 <img src="./issues/header.svg" width="100%" />
 
 <br/>
 
-<img src="./assets/profile-pixel-art.png" width="150" alt="Pixel art avatar" />
+<img src="./imagens/profile.png" width="150" alt="Pixel art avatar" />
 
 <br/>
 
@@ -23,11 +22,9 @@
 
 <img src="./issues/about.svg" width="100%" />
 
-I'm a Computer Science student interested in Data Analysis and Artificial Intelligence.
 
-I explore ways to turn data into meaningful insights and ideas into practical solutions. Currently, my focus is on Data Analysis, AI Engineering, and automation development, using technology to optimize processes and build intelligent solutions.
 
----
+
 
 <img src="./issues/skills.svg" width="100%" />
 
@@ -35,18 +32,25 @@ I explore ways to turn data into meaningful insights and ideas into practical so
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,postgres,git,github,vscode,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres&theme=dark" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=sqlite,html,css,js,ts&theme=dark" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=java,c,cpp,php,git,github,vscode,visualstudio,linux&theme=dark" />
+
+<br/><br/>
+
+Excel · Google Sheets · Power BI · pgAdmin · ChatGPT · Claude · OpenAI API · Streamlit
+
+<br/><br/>
+
+<sub>Currently exploring: Power Query · DAX · Pandas · Jupyter Notebook · Gemini · n8n</sub>
 
 </div>
-
----
-
-## ✦ Currently Exploring
-
-- Data Analysis
-- AI Engineering
-- Data visualization
-- Intelligent solutions and automation
 
 ---
 
@@ -82,21 +86,15 @@ I explore ways to turn data into meaningful insights and ideas into practical so
 
 ---
 
-## ✦ Featured Projects
+
 
 <div align="center">
 
-<a href="https://github.com/LeticiaS2K?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20my%20repositories-9B72CF?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="./imagens/cat.gif" width="120" alt="Animated pixel art cat" />
 
-</div>
+<br/>
 
----
 
-<div align="center">
-
-<img src="./issues/footer.svg" width="100%" />
 
 **Learning, creating and discovering new paths.** ✦
 
