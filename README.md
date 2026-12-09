@@ -1,14 +1,12 @@
 <div align="center">
 
+
 <img src="./issues/header.svg" width="100%" />
 
 <br/>
+<br/>
 
-<img src="./imagens/profile.png" width="100%" alt="Purple pixel art banner" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=B794F4&center=true&vCenter=true&width=600&lines=Data+Analysis;Artificial+Intelligence;Always+learning+and+creating" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=28&duration=3000&pause=1000&color=B794F4&center=true&vCenter=true&width=800&lines=Data+Analysis;Artificial+Intelligence;Always+learning+and+creating" alt="Typing SVG" />
 
 <br/>
 
@@ -17,6 +15,8 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=LeticiaS2K&color=9B72CF&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
+
+<img src="./imagens/profile.png" width="100%" alt="Purple pixel art banner" />
 
 ✦ About
 ---
@@ -41,7 +41,7 @@
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=java,c,cpp,php,git,github,vscode,visualstudio,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,c,cpp,php,git,github,vscode,linux&theme=dark" />
 
 <br/><br/>
 
