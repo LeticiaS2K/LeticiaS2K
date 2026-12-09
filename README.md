@@ -1,79 +1,88 @@
- <!-- Header -->
+
+<!-- CABEÇALHO -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160D2B,50:54258A,100:A855F7&height=190&section=header&text=Let%C3%ADcia%20Rodrigues&fontSize=42&fontColor=F5E9FF&fontAlignY=38&desc=Data%20Analysis%20%7C%20AI%20Engineering&descSize=17&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="./header.svg" width="100%" alt="Cabeçalho"/>
 
-<!-- Pixel Art Avatar -->
-<img src="./assets/profile-pixel-art.png" width="340" alt="Letícia pixel art avatar"/>
+<img src="./profile-pixel-art.png" width="300" alt="Avatar pixel art"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=550&lines=Hello%2C+world!+%E2%9C%A8;Computer+Science+student;Exploring+Data+%26+Artificial+Intelligence;Turning+data+into+insights+%F0%9F%92%9C" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=550&lines=Ol%C3%A1%2C+mundo!+%E2%9C%A8;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Explorando+Dados+e+Intelig%C3%AAncia+Artificial;Transformando+dados+em+conhecimento+%F0%9F%92%9C"/>
 
 <br/><br/>
 
 <a href="mailto:leticiarodriguespereirasantos@gmail.com">
 <img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 <a href="https://linkedin.com/in/letícia-rodrigues-67823a2a4">
 <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=LeticiaS2K&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS"/>
+
+<img src="https://komarev.com/ghpvc/?username=LeticiaS2K&style=for-the-badge&color=6D28D9&label=VISUALIZA%C3%87%C3%95ES+DO+PERFIL"/>
 
 </div>
 
 ---
 
-## ✦ About Me
+## ✦ Sobre mim
+
+<img src="./about.svg" width="100%" alt="Sobre mim"/>
+
+Sou estudante de **Ciência da Computação**, com interesse em Análise de Dados e Engenharia de Inteligência Artificial.
+
+Gosto de explorar como os dados podem revelar informações relevantes e como a Inteligência Artificial pode ser aplicada na construção de soluções inteligentes.
 
 ```python
 class Leticia:
     def __init__(self):
-        self.name = "Letícia Rodrigues"
-        self.degree = "Computer Science"
-        self.focus = ["Data Analysis", "AI Engineering"]
-        self.interests = [
-            "Artificial Intelligence",
+        self.nome = "Letícia Rodrigues"
+        self.formacao = "Ciência da Computação"
+        self.focos = [
+            "Análise de Dados",
+            "Engenharia de IA"
+        ]
+        self.interesses = [
+            "Inteligência Artificial",
             "Machine Learning",
-            "Data Science",
-            "Technology"
+            "Ciência de Dados",
+            "Tecnologia"
         ]
 
-    def goal(self):
-        return "Transforming ideas and data into intelligent solutions."
+    def objetivo(self):
+        return "Transformar dados e ideias em soluções inteligentes."
 ```
 
-I'm a Computer Science student passionate about **Data Analysis and Artificial Intelligence**.
-
-I enjoy exploring how data can reveal insights and how AI can be used to create meaningful solutions.
-
-- 🎓 Computer Science student
-- 📊 Interested in Data Analysis and Data Science
-- 🤖 Exploring AI Engineering and Machine Learning
-- 🐍 Working with Python and SQL
-- 🌱 Always learning and experimenting with new technologies
-- 📍 Brasília, Brazil
+- 🎓 Graduanda em Ciência da Computação
+- 📊 Interesse em Análise de Dados e Ciência de Dados
+- 🤖 Explorando Engenharia de IA e Machine Learning
+- 🐍 Desenvolvendo conhecimentos em Python e SQL
+- 🌱 Sempre aprendendo e explorando novas tecnologias
+- 📍 Brasília, Brasil
 
 ---
 
-## ✦ Tech Universe
+## ✦ Meu universo tecnológico
+
+<img src="./skills.svg" width="100%" alt="Habilidades e tecnologias"/>
 
 <div align="center">
 
-### Languages & Data
+### Linguagens e Dados
 
-<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark"/>
 
 <img src="https://img.shields.io/badge/SQL-8B5CF6?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data%20Analysis-6D28D9?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+<img src="https://img.shields.io/badge/An%C3%A1lise%20de%20Dados-6D28D9?style=for-the-badge&logo=googlesheets&logoColor=white"/>
 
-### AI & Machine Learning
+### Inteligência Artificial
 
 <img src="https://img.shields.io/badge/Machine%20Learning-9333EA?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-A855F7?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-A855F7?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/AI%20Engineering-7E22CE?style=for-the-badge&logo=probot&logoColor=white"/>
 
-### Tools & Environment
+### Ferramentas e Ambiente
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
 
@@ -81,23 +90,25 @@ I enjoy exploring how data can reveal insights and how AI can be used to create 
 
 ---
 
-## ✦ Currently Exploring
+## ✦ Atualmente explorando
 
 <div align="center">
 
-| 🌌 Area | 🔮 Focus |
+| Área | Foco de aprendizado |
 |:---:|:---|
-| Data Analysis | Data exploration and insights |
-| Machine Learning | ML fundamentals and predictive models |
-| AI Engineering | Building practical AI-powered applications |
-| Python | Programming and data manipulation |
-| SQL | Data querying and database fundamentals |
+| Análise de Dados | Exploração, interpretação e visualização de dados |
+| Machine Learning | Fundamentos e modelos preditivos |
+| Engenharia de IA | Desenvolvimento de aplicações com IA |
+| Python | Programação e manipulação de dados |
+| SQL | Consultas e fundamentos de bancos de dados |
 
 </div>
 
 ---
 
-## ✦ GitHub Universe
+## ✦ Meu universo no GitHub
+
+<img src="./gh-stats.svg" width="100%" alt="Estatísticas do GitHub"/>
 
 <div align="center">
 
@@ -113,27 +124,29 @@ I enjoy exploring how data can reveal insights and how AI can be used to create 
 
 ---
 
-## ✦ Contribution Galaxy
+## ✦ Galáxia de contribuições
 
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=LeticiaS2K&bg_color=0D0B16&color=C084FC&line=A855F7&point=F5D0FE&area=true&hide_border=true" width="100%"/>
 
+<img src="https://raw.githubusercontent.com/LeticiaS2K/LeticiaS2K/output/contribution-fx.svg" width="100%" alt="Animação de contribuições"/>
+
 </div>
 
 ---
 
-## ✦ Featured Projects
+## ✦ Projetos em destaque
 
 <div align="center">
 
 <a href="https://github.com/LeticiaS2K?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explorar%20meus%20reposit%C3%B3rios-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/>
+<br/><br/>
 
-*Every project is another little universe of ideas, experiments and learning.*
+*Cada projeto é um novo universo de ideias, experimentos e aprendizados.*
 
 </div>
 
@@ -141,10 +154,10 @@ I enjoy exploring how data can reveal insights and how AI can be used to create 
 
 <div align="center">
 
-### ✧ Thanks for visiting my little universe! ✧
+<img src="./footer.svg" width="100%" alt="Rodapé"/>
 
-**Keep learning. Keep building. Keep exploring.** 💜
+### ✧ Obrigada por visitar meu universo! ✧
 
-<img src="https://raw.githubusercontent.com/LeticiaS2K/LeticiaS2K/output/contribution-fx.svg" width="100%"/>
+**Continue aprendendo. Continue criando. Continue explorando.** 💜
 
 </div>
