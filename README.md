@@ -11,7 +11,7 @@
 <br/>
 
 [![Email](https://img.shields.io/badge/Email-9B72CF?style=flat-square&logo=gmail&logoColor=white)](mailto:leticiarodiguespereirasantos@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-9B72CF?style=flat-square&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/letícia-rodrigues-67823a2a4/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-9B72CF?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/letícia-rodrigues-67823a2a4/)
 ![Profile Views](https://komarev.com/ghpvc/?username=LeticiaS2K&color=9B72CF&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
